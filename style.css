@@ -1,0 +1,94 @@
+/* ==== Reset y base ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2, #ec4899);
+  padding: 20px;
+  color: #333;
+}
+
+/* ==== Contenedor principal ==== */
+.container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+/* ==== Título y descripción ==== */
+.titulo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #4f46e5;
+  margin-bottom: 15px;
+}
+
+.descripcion {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.resaltado {
+  font-weight: bold;
+  color: #ec4899;
+}
+
+/* ==== Tabla ==== */
+.tabla-container {
+  overflow-x: auto;
+  margin-bottom: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+thead tr {
+  background: #4f46e5;
+  color: #fff;
+  text-align: left;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+  background: #f3f4f6;
+}
+
+/* ==== Mensaje motivacional ==== */
+.motivacion {
+  background: linear-gradient(90deg, #34d399, #3b82f6);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.motivacion h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.motivacion p {
+  font-size: 1.1rem;
+  font-style: italic;
+}
